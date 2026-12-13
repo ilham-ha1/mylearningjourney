@@ -1,0 +1,25 @@
+Question 1 – Extract Key Metrics Benchmark Comparison: Random Forest
+vs. XGBoost
+
+  -----------------------------------------------------------------------
+  Metric                          Random Forest                   XGBoost
+  ------------------- ------------------------- -------------------------
+  Training Time                   425.8 seconds           1,682.4 seconds
+
+  Peak Memory Usage                    3,210 MB                  9,124 MB
+
+  Stability                        Low variance             High variance
+  (Run-to-Run Time                              
+  Variance)                                     
+
+  Operational Risks        Stable memory usage;  Memory spike observed at
+                           completed within the   depth 8; higher risk of
+                       nightly batch window; no  exceeding cluster memory
+                        memory spikes observed.         during concurrent
+                                                               workloads.
+  -----------------------------------------------------------------------
+
+Key Finding: Random Forest is more resource-efficient and operationally
+predictable based on the benchmark logs. It trains faster, uses
+substantially less peak memory, and has lower run-to-run time variance
+than XGBoost.
