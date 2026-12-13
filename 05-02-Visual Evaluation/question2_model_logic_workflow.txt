@@ -1,0 +1,39 @@
+QUESTION 2 — TASK 2
+STRUCTURED MODEL-LOGIC WORKFLOW
+
+Purpose
+Separate model definition, training, validation, loss calculation, metrics, and optimizer configuration so all experiments follow the same rules.
+
+1. Model definition
+- Keep architecture creation in a dedicated model component.
+- Allow the model name and pretrained-weight option to be selected through configuration.
+- Replace the final classification layer to match the number of classes in the selected dataset.
+- Keep the forward pass responsible only for producing model predictions.
+
+2. Training behavior
+- Set the model to training mode at the start of each training epoch.
+- For each batch, send images through the model, calculate loss, clear previous gradients, backpropagate, and update model weights.
+- Accumulate training loss and classification metrics across batches.
+- Keep the training-step logic in one reusable function or module.
+
+3. Validation behavior
+- Set the model to evaluation mode and disable gradient calculation.
+- Run validation data through the same model without updating weights.
+- Calculate validation loss and the same classification metrics used for training.
+- Keep validation logic separate from training logic but use shared metric definitions.
+- Run validation at a consistent point, such as the end of every epoch.
+
+4. Loss and metrics
+- Define the loss function centrally, for example cross-entropy loss for a standard single-label, multi-class classification task.
+- Define metric calculations once, including accuracy and, when relevant, precision, recall, and F1-score.
+- Aggregate metrics consistently across batches and log them with clear names, such as train_loss, val_loss, train_accuracy, and val_accuracy.
+- Use the same metric definitions and class-label mapping across all model variants.
+
+5. Optimizer and parameters
+- Configure optimizer type, learning rate, weight decay, and scheduler in a central configuration.
+- Create the optimizer from the model parameters.
+- If a learning-rate scheduler is used, define when it steps and which metric it monitors.
+- Record optimizer and scheduler settings for every run.
+
+Expected result
+A reusable model/training component ensures that model behavior, loss calculations, validation, and metric logging remain consistent when architectures or hyperparameters change.

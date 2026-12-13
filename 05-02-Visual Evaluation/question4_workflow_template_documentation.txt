@@ -1,0 +1,9 @@
+QUESTION 4 — TASK 4
+WORKFLOW TEMPLATE DOCUMENTATION
+
+- Purpose: This template provides a consistent, reusable process for image-classification experiments by separating data handling, model logic, training/evaluation, configuration, and logging.
+- How to use it: Select or create an experiment configuration, set the random seed, dataset version, preprocessing, model, optimizer, and training parameters, then run the same workflow entry point.
+- Where to add a dataset: Register the dataset and its class labels in the DataModule; define its preprocessing and split settings there. Do not duplicate data-loading logic in the training script.
+- Where to add a model: Add the architecture in the model component, configure its classification head for the target classes, and select it through the experiment configuration. Keep the shared training and evaluation flow unchanged.
+- How components interact: The configuration supplies settings to the DataModule and model component; the DataModule provides DataLoaders; the training component consumes batches and model predictions; the logger records metrics and configuration; the checkpoint manager saves selected model states.
+- Reproducibility and comparison: Keep data versions, split seeds, transforms, metric definitions, and logging names consistent. Record every run's configuration and change only the variable being tested so results can be compared fairly.

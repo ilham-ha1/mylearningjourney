@@ -1,0 +1,22 @@
+QUESTION 3 — TASK 3
+UNIFIED TRAINING-FLOW DESCRIPTION
+
+The reusable workflow starts by loading a single experiment configuration containing the dataset location and version, random seed, preprocessing settings, model architecture, pretrained-weight option, optimizer, learning rate, batch size, and number of epochs.
+
+The workflow initializes the random seeds and experiment logger, then creates the DataModule. The DataModule validates the dataset, applies the configured transforms, creates or loads the reproducible train/validation splits, and returns the corresponding DataLoaders.
+
+Next, the model component builds the selected architecture and configures its classification head for the dataset's number of classes. The training component connects the model, loss function, optimizer, optional scheduler, and metric definitions.
+
+For each epoch, the workflow performs training batches: forward pass, loss calculation, gradient reset, backpropagation, and optimizer update. It aggregates and logs training loss and metrics. At the end of the epoch, it runs validation in evaluation mode without gradient updates, calculates validation loss and metrics, and logs them using the same naming and aggregation rules.
+
+The workflow then updates the learning-rate scheduler if configured, saves a checkpoint according to the defined validation criterion, and records the configuration and results. After all epochs, it reports the best validation checkpoint and final metrics. The test set is evaluated only after model selection is complete.
+
+Overall sequence:
+1. Load configuration and initialize reproducibility settings.
+2. Initialize logger and DataModule.
+3. Build model, loss function, optimizer, and optional scheduler.
+4. Train for each epoch and log training metrics.
+5. Validate, log validation metrics, update scheduler, and save checkpoints.
+6. Evaluate the selected model on the held-out test set and export results.
+
+This single entry point makes experiment execution predictable and allows different models to use the same data and evaluation workflow.

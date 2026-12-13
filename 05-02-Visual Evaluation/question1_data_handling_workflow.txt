@@ -1,0 +1,39 @@
+QUESTION 1 — TASK 1
+STRUCTURED DATA-HANDLING WORKFLOW
+
+Purpose
+Centralize dataset definition, preprocessing, splitting, and batch loading so every experiment uses the same data pipeline.
+
+1. Dataset definition
+- Keep dataset paths, class names, label mapping, and dataset version in one configuration file.
+- Use one reusable dataset class or dataset loader for reading images and labels.
+- Validate that files exist, labels are valid, and class-to-index mapping is consistent.
+- Keep training, validation, and test datasets clearly separated.
+
+2. Preprocessing and transforms
+- Define transforms in one shared data module rather than scattering them across training scripts.
+- Apply training-only augmentation to the training dataset, such as random crop, horizontal flip, and color adjustment when appropriate.
+- Apply deterministic preprocessing to validation and test data, such as resize, center crop, and normalization.
+- Use the same image size, normalization mean and standard deviation, and channel format wherever the model expects them.
+- Record transform settings in the experiment configuration.
+
+3. Train/validation/test split
+- Create splits once using a fixed random seed and a documented split ratio.
+- Use stratified splitting for classification when appropriate to preserve class proportions.
+- Prevent overlap between training, validation, and test samples.
+- Keep the test set separate from model selection and hyperparameter tuning.
+
+4. Batch loading
+- Create separate DataLoaders for training, validation, and testing.
+- Configure batch size, shuffle behavior, number of workers, pin-memory, and drop-last in one place.
+- Shuffle training data; do not shuffle validation or test data unless there is a specific reason.
+- Use the same loader configuration across comparable experiments.
+
+5. Consistency and reproducibility
+- Store dataset version, split seed, image size, batch size, normalization, and augmentation settings in a configuration file.
+- Reuse the same DataModule for every model variant.
+- Log the configuration and dataset identifier with each experiment.
+- Change only the intended experimental variable when comparing models.
+
+Expected result
+A single reusable DataModule provides consistent data loading and preprocessing for every training and evaluation run.
