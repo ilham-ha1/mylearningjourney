@@ -1,0 +1,88 @@
+# Reproducibility setup for the segmentation ablation activity.
+# This is an illustrative, ready-to-adapt configuration; replace assumed
+# hardware/data details with the exact details from your own experiment.
+
+project: segmentation_ablation
+experiment_id: segmentation_ablation_2026_12
+
+reproducibility:
+  # Use the same seed set for every variant so comparisons are paired.
+  seeds: [42, 43, 44, 45, 46]
+  deterministic_algorithms: true
+  cudnn_deterministic: true
+  cudnn_benchmark: false
+  python_hash_seed: 42
+
+software_environment:
+  operating_system: "Ubuntu 22.04 (assumed)"
+  python: "3.10.13"
+  pytorch: "2.1.0"
+  torchvision: "0.16.0"
+  numpy: "1.26.2"
+  hydra_core: "1.3.2"
+  cuda: "12.1 (assumed GPU environment)"
+  cudnn: "8.9 (assumed GPU environment)"
+  hardware: "NVIDIA A100; keep hardware constant across variants (assumed)"
+  dependencies:
+    - "torch==2.1.0"
+    - "torchvision==0.16.0"
+    - "numpy==1.26.2"
+    - "hydra-core==1.3.2"
+
+configuration:
+  config_file: "configs/segmentation.yaml"
+  model: "U-Net with ResNet-34 encoder"
+  optimizer: "Adam"
+  learning_rate: 0.001
+  batch_size: 16
+  epochs: 30
+  skip_connections: false
+  augmentation:
+    horizontal_flip: true
+  loss: "Dice + Cross Entropy"
+  metric: "mean IoU"
+
+# Change exactly one factor from the baseline in each ablation variant.
+variants:
+  baseline:
+    optimizer: "Adam"
+    batch_size: 16
+    skip_connections: false
+  optimizer_sgd:
+    optimizer: "SGD"
+    batch_size: 16
+    skip_connections: false
+  batch_size_32:
+    optimizer: "Adam"
+    batch_size: 32
+    skip_connections: false
+  skip_connections_on:
+    optimizer: "Adam"
+    batch_size: 16
+    skip_connections: true
+
+data:
+  dataset_name: "segmentation_dataset"
+  dataset_version: "v1.3 (assumed for this activity)"
+  split_manifest: "data/splits/v1.3_split.json"
+  note: "Use the identical train/validation/test split for every variant."
+
+training:
+  # Assumes train.py accepts these CLI arguments; adapt names to your script.
+  single_run_command: >-
+    python train.py --config configs/segmentation.yaml --seed 42
+    --dataset-version v1.3
+  all_seeds_command: >-
+    for seed in 42 43 44 45 46; do
+    python train.py --config configs/segmentation.yaml --seed "$seed"
+    --dataset-version v1.3; done
+
+logging:
+  record_for_each_run:
+    - "variant name and seed"
+    - "git commit hash"
+    - "dataset version and split manifest"
+    - "full resolved configuration"
+    - "software and hardware environment"
+    - "validation mean IoU"
+    - "model checkpoint path"

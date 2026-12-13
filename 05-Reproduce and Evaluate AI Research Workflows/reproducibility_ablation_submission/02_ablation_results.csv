@@ -1,0 +1,5 @@
+variant,optimizer,batch_size,skip_connections,n_runs,mean_iou,standard_deviation,difference_from_baseline,interpretation,run_seed_42,run_seed_43,run_seed_44,run_seed_45,run_seed_46
+Baseline,Adam,16,false,5,0.842,0.00235,0.000,Reference baseline,0.838,0.842,0.844,0.843,0.843
+Optimizer change: SGD,SGD,16,false,5,0.836,0.00332,-0.006,Lower than baseline; no improvement in this illustrative comparison,0.831,0.837,0.835,0.840,0.837
+Batch size change: 32,Adam,32,false,5,0.839,0.00187,-0.003,Small decrease; likely within run-to-run variation,0.836,0.840,0.839,0.841,0.839
+Architecture change: skip connections,Adam,16,true,5,0.856,0.00235,0.014,Strong improvement signal; validate with real runs and statistical testing,0.852,0.856,0.858,0.857,0.857

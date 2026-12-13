@@ -1,0 +1,5 @@
+Variant,MeanIoU,Std Dev,Delta vs Baseline,Interpretation
+Baseline (Adam),0.842,0.004,0.0,Reference baseline
+SGD (Changed Optimizer),0.839,0.003,-0.003,Slightly worse; no improvement
+Batch Size = 32,0.846,0.005,0.004,"Small gain; below 2× baseline SD threshold, likely noise"
+Add Skip Connections,0.853,0.002,0.011,Meaningful improvement; gain exceeds 2× baseline SD
