@@ -70,5 +70,3 @@ flowchart TD
 - [Modern AI Models for Vision and Multimodal Understanding](https://www.coursera.org/learn/modern-ai-models-vision-multimodal-understanding)
 - [Fine-Tune Your Own LLM: LoRA, QLoRA & PEFT](https://www.coursera.org/learn/fine-tune-your-own-llm-lora-qlora--peft)
 - [End-to-End Multimodal AI: Fine-Tuning, Fusion, and MLOps](https://www.coursera.org/learn/end-to-end-multimodal-ai-fine-tuning-fusion-and-mlops)
-
-Pick branches that match the research direction; optional courses don't all need to be taken at once.
