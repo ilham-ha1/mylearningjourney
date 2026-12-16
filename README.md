@@ -3,7 +3,7 @@
 My study notes and practice notebooks, from Python basics to deep learning, as preparation for research.
 Every course is backed by a Coursera certificate; the dates below come from each certificate's verification page.
 
-**Progress:** 6 of 12 roadmap courses completed (5/5 core courses + research support) · last updated 15 December 2026
+**Progress:** 7 of 12 roadmap courses completed (5/5 core courses + research support + 1 optional) · last updated 16 December 2026
 
 ## Course mind map
 
@@ -13,7 +13,7 @@ Arrows show the suggested learning path, not official Coursera prerequisites.
 flowchart TD
     classDef main fill:#27223d,stroke:#b7a7ff,stroke-width:2px,color:#edf0f7
     classDef optional fill:#16332e,stroke:#85dbb8,stroke-width:1px,stroke-dasharray:5 4,color:#edf0f7
-    classDef progress fill:#16332e,stroke:#85dbb8,stroke-width:2px,color:#edf0f7
+    classDef done fill:#16332e,stroke:#85dbb8,stroke-width:2px,color:#edf0f7
     classDef research fill:#352c20,stroke:#f0ce98,stroke-width:2px,color:#edf0f7
 
     subgraph F["FOUNDATIONS"]
@@ -29,7 +29,7 @@ flowchart TD
 
     GNN["<b>OPTIONAL</b><br/>Hands-On Graph Neural<br/>Networks Using Python<br/><i>GCN · GAT · GraphSAGE</i><br/>⬜ not started"]:::optional
     GEN["<b>OPTIONAL</b><br/>Programming Generative AI:<br/>Image and Language Models<br/><i>Autoencoder · VAE · diffusion</i><br/>⬜ not started"]:::optional
-    GPU["<b>OPTIONAL</b><br/>Deep Learning: Advanced Backbones<br/>and Efficient GPU Training<br/><i>ViT · AMP · DDP/FSDP · tracking</i><br/>🔄 in progress"]:::progress
+    GPU["<b>OPTIONAL</b><br/>Deep Learning: Advanced Backbones<br/>and Efficient GPU Training<br/><i>ViT · AMP · DDP/FSDP · tracking</i><br/>✅ 16 Dec 2026"]:::done
     NLP["<b>CORE</b><br/>Gen AI Foundational Models for<br/>NLP & Language Understanding<br/><i>Embeddings · encoder–decoder · Seq2Seq</i><br/>✅ 12 Dec 2026"]:::main
 
     F -->|Graph data| GNN
@@ -49,7 +49,7 @@ flowchart TD
 ```
 
 **Legend:** purple = core course · green = optional course · yellow = supports all research paths ·
-✅ completed (certificate date) · 🔄 in progress · ⬜ not started (dashed border)
+✅ completed (certificate date) · ⬜ not started (dashed border)
 
 ## Certificate timeline
 
@@ -61,7 +61,7 @@ flowchart TD
 | 12 Dec 2026 | [Deep Learning with PyTorch](https://www.coursera.org/learn/deep-learning-with-pytorch) | Core | 96.62% | [03-Deep Learning w Pytorch](03-Deep%20Learning%20w%20Pytorch) | [verify](https://www.coursera.org/account/accomplishments/verify/ZV1OZB7MMN2B) |
 | 12 Dec 2026 | [Gen AI Foundational Models for NLP & Language Understanding](https://www.coursera.org/learn/gen-ai-foundational-models-for-nlp-and-language-understanding) | Core | 91.66% | [04-NLP and Language Understanding](04-NLP%20and%20Language%20Understanding) | [verify](https://www.coursera.org/account/accomplishments/verify/66PFA3BD3CGZ) |
 | 13 Dec 2026 | [Reproduce and Evaluate AI Research Workflows](https://www.coursera.org/learn/reproduce-and-evaluate-ai-research-workflows) | Research support | 90% | [05-Reproduce and Evaluate AI Research Workflows](05-Reproduce%20and%20Evaluate%20AI%20Research%20Workflows) | [verify](https://www.coursera.org/account/accomplishments/verify/PIFG71FAV3MM) |
-| 🔄 in progress | [Deep Learning: Advanced Backbones and Efficient GPU Training](https://www.coursera.org/learn/deep-learning-advanced-backbones-and-efficient-gpu-training) | Optional | – | [06-Deep Learning: Advanced Backbones and Efficient GPU](06-Deep%20Learning%3A%20Advanced%20Backbones%20and%20Efficient%20GPU) | – |
+| 16 Dec 2026 | [Deep Learning: Advanced Backbones and Efficient GPU Training](https://www.coursera.org/learn/deep-learning-advanced-backbones-and-efficient-gpu-training) | Optional | 96.25% | [06-Deep Learning: Advanced Backbones and Efficient GPU](06-Deep%20Learning%3A%20Advanced%20Backbones%20and%20Efficient%20GPU) | [verify](https://www.coursera.org/account/accomplishments/verify/GL3N6KBHUBY8) |
 
 ### Not started yet (optional)
 
