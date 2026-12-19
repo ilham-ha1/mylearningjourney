@@ -1,9 +1,9 @@
 # jupyter-nt
 
 My study notes and practice notebooks, from Python basics to deep learning, as preparation for research.
-Every course is backed by a Coursera certificate; the dates below come from each certificate's verification page.
+Completed courses are backed by Coursera certificates; the dates below come from each certificate's verification page.
 
-**Progress:** 7 of 12 roadmap courses completed (5/5 core courses + research support + 1 optional) · last updated 16 December 2026
+**Progress:** 7 of 13 roadmap courses completed (5/5 core courses + research support + 1 optional) · last updated 19 December 2026
 
 ## Course mind map
 
@@ -31,11 +31,13 @@ flowchart TD
     GEN["<b>OPTIONAL</b><br/>Programming Generative AI:<br/>Image and Language Models<br/><i>Autoencoder · VAE · diffusion</i><br/>⬜ not started"]:::optional
     GPU["<b>OPTIONAL</b><br/>Deep Learning: Advanced Backbones<br/>and Efficient GPU Training<br/><i>ViT · AMP · DDP/FSDP · tracking</i><br/>✅ 16 Dec 2026"]:::done
     NLP["<b>CORE</b><br/>Gen AI Foundational Models for<br/>NLP & Language Understanding<br/><i>Embeddings · encoder–decoder · Seq2Seq</i><br/>✅ 12 Dec 2026"]:::main
+    DATA["<b>OPTIONAL</b><br/>Data Prep for Machine Learning<br/>in Python<br/><i>Pandas · EDA · encoding · scaling</i><br/>⬜ not started"]:::optional
 
     F -->|Graph data| GNN
     F -->|Generative models| GEN
     F -->|Vision & GPU| GPU
     F -->|Sequence data| NLP
+    F -->|Data preparation| DATA
 
     VIS["<b>OPTIONAL</b><br/>Modern AI Models for Vision<br/>and Multimodal Understanding<br/><i>Transformer/ViT · CLIP · alignment</i><br/>⬜ not started"]:::optional
     LORA["<b>OPTIONAL</b><br/>Fine-Tune Your Own LLM:<br/>LoRA, QLoRA & PEFT<br/><i>Adapting pretrained models</i><br/>⬜ not started"]:::optional
@@ -70,3 +72,4 @@ flowchart TD
 - [Modern AI Models for Vision and Multimodal Understanding](https://www.coursera.org/learn/modern-ai-models-vision-multimodal-understanding)
 - [Fine-Tune Your Own LLM: LoRA, QLoRA & PEFT](https://www.coursera.org/learn/fine-tune-your-own-llm-lora-qlora--peft)
 - [End-to-End Multimodal AI: Fine-Tuning, Fusion, and MLOps](https://www.coursera.org/learn/end-to-end-multimodal-ai-fine-tuning-fusion-and-mlops)
+- [Data Prep for Machine Learning in Python](https://www.coursera.org/learn/data-prep-for-machine-learning-python) — CFI; Python, Pandas, and scikit-learn for cleaning, EDA, imputation, feature engineering, encoding, and scaling (about 6 hours).
