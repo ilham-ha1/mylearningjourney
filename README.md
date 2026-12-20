@@ -41,7 +41,7 @@ flowchart TD
     F -->|Data preparation| DATA
     F -->|Probability & statistics| STAT
 
-    VIS["<b>OPTIONAL</b><br/>Modern AI Models for Vision<br/>and Multimodal Understanding<br/><i>Transformer/ViT · CLIP · alignment</i><br/>⬜ not started"]:::optional
+    VIS["<b>OPTIONAL</b><br/>Introduction to Deep Learning<br/><i>Transformer/ViT · CLIP · contrastive learning · coding lab</i><br/>⬜ not started"]:::optional
     LORA["<b>OPTIONAL</b><br/>Fine-Tune Your Own LLM:<br/>LoRA, QLoRA & PEFT<br/><i>Adapting pretrained models</i><br/>⬜ not started"]:::optional
     MM["<b>OPTIONAL</b><br/>End-to-End Multimodal AI:<br/>Fine-Tuning, Fusion, and MLOps<br/><i>Fusion · retrieval · pipeline</i><br/>⬜ not started"]:::optional
 
@@ -71,7 +71,7 @@ flowchart TD
 
 ### Not started yet (optional)
 
-- [Modern AI Models for Vision and Multimodal Understanding](https://www.coursera.org/learn/modern-ai-models-vision-multimodal-understanding)
+- [Introduction to Deep Learning](https://www.coursera.org/learn/introduction-to-deep-learning-boulder) — University of Colorado Boulder; Transformer, Vision Transformer, CLIP, contrastive learning, dan lab Python menggunakan ViT dan CLIP pralatih untuk klasifikasi gambar.
 - [Fine-Tune Your Own LLM: LoRA, QLoRA & PEFT](https://www.coursera.org/learn/fine-tune-your-own-llm-lora-qlora--peft)
 - [End-to-End Multimodal AI: Fine-Tuning, Fusion, and MLOps](https://www.coursera.org/learn/end-to-end-multimodal-ai-fine-tuning-fusion-and-mlops)
 - [Data Prep for Machine Learning in Python](https://www.coursera.org/learn/data-prep-for-machine-learning-python) — CFI; Python, Pandas, and scikit-learn for cleaning, EDA, imputation, feature engineering, encoding, and scaling (about 6 hours).
