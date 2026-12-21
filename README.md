@@ -68,7 +68,7 @@ flowchart TD
 | 16 Dec 2026 | [Deep Learning: Advanced Backbones and Efficient GPU Training](https://www.coursera.org/learn/deep-learning-advanced-backbones-and-efficient-gpu-training) | Optional | 96.25% | [06-Deep Learning: Advanced Backbones and Efficient GPU](06-Deep%20Learning%3A%20Advanced%20Backbones%20and%20Efficient%20GPU) | [verify](https://www.coursera.org/account/accomplishments/verify/GL3N6KBHUBY8) |
 | 19 Dec 2026 | [Hands-On Graph Neural Networks Using Python](https://www.coursera.org/learn/packt-hands-on-graph-neural-networks-using-python-) | Optional | 95.56% | [07-Graph NN/Hands-On-Graph-Neural-Networks-Using-Python](07-Graph%20NN/Hands-On-Graph-Neural-Networks-Using-Python) | [verify](https://www.coursera.org/account/accomplishments/verify/CNVDYWI24ILQ) |
 | 20 Dec 2026 | [Programming Generative AI: Image and Language Models](https://www.coursera.org/learn/pearson-programming-generative-ai-video-course-2-zmq5p) | Optional | 93.33% | [08-GEN AI Image and Language](08-GEN%20AI%20Image%20and%20Language) | [verify](https://www.coursera.org/account/accomplishments/verify/YKWATGZ3NN62) |
-| 21 Dec 2026 | [Introduction to Deep Learning](https://www.coursera.org/learn/introduction-to-deep-learning-boulder) | Optional | 90.95% | — | [verify](https://www.coursera.org/account/accomplishments/verify/YVERAZUURCQ9) |
+| 21 Dec 2026 | [Introduction to Deep Learning](https://www.coursera.org/learn/introduction-to-deep-learning-boulder) | Optional | 90.95% | [09-Intro Deep Learning wClip](09-Intro%20Deep%20Learning%20wClip) | [verify](https://www.coursera.org/account/accomplishments/verify/YVERAZUURCQ9) |
 
 ### Not started yet (optional)
 
