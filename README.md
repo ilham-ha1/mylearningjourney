@@ -3,7 +3,7 @@
 My study notes and practice notebooks, from Python basics to deep learning, as preparation for research.
 Completed courses are backed by Coursera certificates; the dates below come from each certificate's verification page.
 
-**Progress:** 9 of 14 roadmap courses completed (5/5 core courses + research support + 3 optional) · last updated 20 December 2026
+**Progress:** 10 of 14 roadmap courses completed (5/5 core courses + research support + 4 optional) · last updated 21 December 2026
 
 ## Course mind map
 
@@ -41,7 +41,7 @@ flowchart TD
     F -->|Data preparation| DATA
     F -->|Probability & statistics| STAT
 
-    VIS["<b>OPTIONAL</b><br/>Introduction to Deep Learning<br/><i>Transformer/ViT · CLIP · contrastive learning · coding lab</i><br/>⬜ not started"]:::optional
+    VIS["<b>OPTIONAL</b><br/>Introduction to Deep Learning<br/><i>Transformer/ViT · CLIP · contrastive learning · coding lab</i><br/>✅ 21 Dec 2026"]:::done
     LORA["<b>OPTIONAL</b><br/>Fine-Tune Your Own LLM:<br/>LoRA, QLoRA & PEFT<br/><i>Adapting pretrained models</i><br/>⬜ not started"]:::optional
     MM["<b>OPTIONAL</b><br/>End-to-End Multimodal AI:<br/>Fine-Tuning, Fusion, and MLOps<br/><i>Fusion · retrieval · pipeline</i><br/>⬜ not started"]:::optional
 
@@ -68,10 +68,10 @@ flowchart TD
 | 16 Dec 2026 | [Deep Learning: Advanced Backbones and Efficient GPU Training](https://www.coursera.org/learn/deep-learning-advanced-backbones-and-efficient-gpu-training) | Optional | 96.25% | [06-Deep Learning: Advanced Backbones and Efficient GPU](06-Deep%20Learning%3A%20Advanced%20Backbones%20and%20Efficient%20GPU) | [verify](https://www.coursera.org/account/accomplishments/verify/GL3N6KBHUBY8) |
 | 19 Dec 2026 | [Hands-On Graph Neural Networks Using Python](https://www.coursera.org/learn/packt-hands-on-graph-neural-networks-using-python-) | Optional | 95.56% | [07-Graph NN/Hands-On-Graph-Neural-Networks-Using-Python](07-Graph%20NN/Hands-On-Graph-Neural-Networks-Using-Python) | [verify](https://www.coursera.org/account/accomplishments/verify/CNVDYWI24ILQ) |
 | 20 Dec 2026 | [Programming Generative AI: Image and Language Models](https://www.coursera.org/learn/pearson-programming-generative-ai-video-course-2-zmq5p) | Optional | 93.33% | [08-GEN AI Image and Language](08-GEN%20AI%20Image%20and%20Language) | [verify](https://www.coursera.org/account/accomplishments/verify/YKWATGZ3NN62) |
+| 21 Dec 2026 | [Introduction to Deep Learning](https://www.coursera.org/learn/introduction-to-deep-learning-boulder) | Optional | 90.95% | — | [verify](https://www.coursera.org/account/accomplishments/verify/YVERAZUURCQ9) |
 
 ### Not started yet (optional)
 
-- [Introduction to Deep Learning](https://www.coursera.org/learn/introduction-to-deep-learning-boulder) — University of Colorado Boulder; Transformer, Vision Transformer, CLIP, contrastive learning, dan lab Python menggunakan ViT dan CLIP pralatih untuk klasifikasi gambar.
 - [Fine-Tune Your Own LLM: LoRA, QLoRA & PEFT](https://www.coursera.org/learn/fine-tune-your-own-llm-lora-qlora--peft)
 - [End-to-End Multimodal AI: Fine-Tuning, Fusion, and MLOps](https://www.coursera.org/learn/end-to-end-multimodal-ai-fine-tuning-fusion-and-mlops)
 - [Data Prep for Machine Learning in Python](https://www.coursera.org/learn/data-prep-for-machine-learning-python) — CFI; Python, Pandas, and scikit-learn for cleaning, EDA, imputation, feature engineering, encoding, and scaling (about 6 hours).
