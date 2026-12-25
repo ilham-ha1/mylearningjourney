@@ -3,7 +3,7 @@
 My study notes and practice notebooks, from Python basics to deep learning, as preparation for research.
 Completed courses are backed by Coursera certificates; the dates below come from each certificate's verification page.
 
-**Progress:** 11 of 14 roadmap courses completed (5/5 core courses + research support + 5 optional) · last updated 22 December 2026
+**Progress:** 12 of 14 roadmap courses completed (5/5 core courses + research support + 6 optional) · last updated 25 December 2026
 
 ## Study guides
 
@@ -53,7 +53,7 @@ flowchart TD
     GPU["<b>OPTIONAL</b><br/>Deep Learning: Advanced Backbones<br/>and Efficient GPU Training<br/><i>ViT · AMP · DDP/FSDP · tracking</i><br/>✅ 16 Dec 2026"]:::done
     NLP["<b>CORE</b><br/>Gen AI Foundational Models for<br/>NLP & Language Understanding<br/><i>Embeddings · encoder–decoder · Seq2Seq</i><br/>✅ 12 Dec 2026"]:::main
     DATA["<b>OPTIONAL</b><br/>Data Prep for Machine Learning<br/>in Python<br/><i>Pandas · EDA · encoding · scaling</i><br/>⬜ not started"]:::optional
-    STAT["<b>OPTIONAL</b><br/>Probability and Statistics:<br/>To p or not to p?<br/><i>Probability · inference · hypothesis tests</i><br/>⬜ not started"]:::optional
+    STAT["<b>OPTIONAL</b><br/>Probability and Statistics:<br/>To p or not to p?<br/><i>Probability · inference · hypothesis tests</i><br/>✅ 25 Dec 2026"]:::done
 
     F -->|Graph data| GNN
     F -->|Generative models| GEN
@@ -91,9 +91,9 @@ flowchart TD
 | 20 Dec 2026 | [Programming Generative AI: Image and Language Models](https://www.coursera.org/learn/pearson-programming-generative-ai-video-course-2-zmq5p) | Optional | 93.33% | [08-GEN AI Image and Language](08-GEN%20AI%20Image%20and%20Language) | [verify](https://www.coursera.org/account/accomplishments/verify/YKWATGZ3NN62) |
 | 21 Dec 2026 | [Introduction to Deep Learning](https://www.coursera.org/learn/introduction-to-deep-learning-boulder) | Optional | 90.95% | [09-Intro Deep Learning wClip](09-Intro%20Deep%20Learning%20wClip) | [verify](https://www.coursera.org/account/accomplishments/verify/YVERAZUURCQ9) |
 | 22 Dec 2026 | [Fine-Tune Your Own LLM: LoRA, QLoRA & PEFT](https://www.coursera.org/learn/fine-tune-your-own-llm-lora-qlora--peft) | Optional | 88% | [10-FineTune LoRA, QLoRA & PEFT](10-FineTune%20LoRA%2C%20QLoRA%20%26%20PEFT) | [verify](https://www.coursera.org/account/accomplishments/verify/YNZJHL2Y0CRJ) |
+| 25 Dec 2026 | [Probability and Statistics: To p or not to p?](https://www.coursera.org/learn/probability-statistics) | Optional | 89% | [11-Probability and Statistic](11-Probability%20and%20Statistic) | [verify](https://www.coursera.org/account/accomplishments/verify/2NLTUPNVE1PQ) |
 
 ### Not started yet (optional)
 
 - [End-to-End Multimodal AI: Fine-Tuning, Fusion, and MLOps](https://www.coursera.org/learn/end-to-end-multimodal-ai-fine-tuning-fusion-and-mlops)
 - [Data Prep for Machine Learning in Python](https://www.coursera.org/learn/data-prep-for-machine-learning-python) — CFI; Python, Pandas, and scikit-learn for cleaning, EDA, imputation, feature engineering, encoding, and scaling (about 6 hours).
-- [Probability and Statistics: To p or not to p?](https://www.coursera.org/learn/probability-statistics) — University of London; probability, descriptive statistics, estimation, confidence intervals, and hypothesis testing (about 2 weeks at 10 hours/week). Currently included with Coursera Plus.
