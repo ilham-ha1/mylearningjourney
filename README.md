@@ -3,7 +3,7 @@
 My study notes and practice notebooks, from Python basics to deep learning, as preparation for research.
 Completed courses are backed by Coursera certificates; the dates below come from each certificate's verification page.
 
-**Progress:** 12 of 14 roadmap courses completed (5/5 core courses + research support + 6 optional) · last updated 25 December 2026
+**Progress:** 11 of 14 roadmap courses completed (5/5 core courses + research support + 5 optional) · last updated 25 December 2026
 
 ## Study guides
 
@@ -24,7 +24,6 @@ One illustrated PDF per folder that explains the material in simple English, wit
 | [08-GEN AI Image and Language](08-GEN%20AI%20Image%20and%20Language) | [Generating Images and Text](08-GEN%20AI%20Image%20and%20Language/00%20-%20Study%20Guide%20-%20Generating%20Images%20and%20Text.pdf) | CNN, autoencoder, VAE, diffusion, language models, seq2seq, RAG | 16 |
 | [09-Intro Deep Learning wClip](09-Intro%20Deep%20Learning%20wClip) | [From a Straight Line to CLIP](09-Intro%20Deep%20Learning%20wClip/00%20-%20Study%20Guide%20-%20From%20a%20Straight%20Line%20to%20CLIP.pdf) | SVM, neural networks, backpropagation, CNN, LSTM, attention, BERT/GPT, ViT, CLIP | 17 |
 | [10-FineTune LoRA, QLoRA & PEFT](10-FineTune%20LoRA%2C%20QLoRA%20%26%20PEFT) | [Fine-Tuning with LoRA and QLoRA](10-FineTune%20LoRA%2C%20QLoRA%20%26%20PEFT/00%20-%20Study%20Guide%20-%20Fine-Tuning%20with%20LoRA%20and%20QLoRA.pdf) | LoRA, QLoRA, GPU memory, quantization, data preparation, DoRA, DPO/ORPO, evaluation | 21 |
-| [11-Probability and Statistic](11-Probability%20and%20Statistic) | [Making Sense of Uncertainty](11-Probability%20and%20Statistic/00%20-%20Study%20Guide%20-%20Making%20Sense%20of%20Uncertainty.pdf) | Monty Hall, decisions under uncertainty, mean and variance, distributions, expected value, Bayes | 20 |
 
 ## Course mind map
 
@@ -53,14 +52,12 @@ flowchart TD
     GPU["<b>OPTIONAL</b><br/>Deep Learning: Advanced Backbones<br/>and Efficient GPU Training<br/><i>ViT · AMP · DDP/FSDP · tracking</i><br/>✅ 16 Dec 2026"]:::done
     NLP["<b>CORE</b><br/>Gen AI Foundational Models for<br/>NLP & Language Understanding<br/><i>Embeddings · encoder–decoder · Seq2Seq</i><br/>✅ 12 Dec 2026"]:::main
     DATA["<b>OPTIONAL</b><br/>Data Prep for Machine Learning<br/>in Python<br/><i>Pandas · EDA · encoding · scaling</i><br/>⬜ not started"]:::optional
-    STAT["<b>OPTIONAL</b><br/>Probability and Statistics:<br/>To p or not to p?<br/><i>Probability · inference · hypothesis tests</i><br/>✅ 25 Dec 2026"]:::done
 
     F -->|Graph data| GNN
     F -->|Generative models| GEN
     F -->|Vision & GPU| GPU
     F -->|Sequence data| NLP
     F -->|Data preparation| DATA
-    F -->|Probability & statistics| STAT
 
     VIS["<b>OPTIONAL</b><br/>Introduction to Deep Learning<br/><i>Transformer/ViT · CLIP · contrastive learning · coding lab</i><br/>✅ 21 Dec 2026"]:::done
     LORA["<b>OPTIONAL</b><br/>Fine-Tune Your Own LLM:<br/>LoRA, QLoRA & PEFT<br/><i>Adapting pretrained models</i><br/>✅ 22 Dec 2026"]:::done
@@ -91,7 +88,6 @@ flowchart TD
 | 20 Dec 2026 | [Programming Generative AI: Image and Language Models](https://www.coursera.org/learn/pearson-programming-generative-ai-video-course-2-zmq5p) | Optional | 93.33% | [08-GEN AI Image and Language](08-GEN%20AI%20Image%20and%20Language) | [verify](https://www.coursera.org/account/accomplishments/verify/YKWATGZ3NN62) |
 | 21 Dec 2026 | [Introduction to Deep Learning](https://www.coursera.org/learn/introduction-to-deep-learning-boulder) | Optional | 90.95% | [09-Intro Deep Learning wClip](09-Intro%20Deep%20Learning%20wClip) | [verify](https://www.coursera.org/account/accomplishments/verify/YVERAZUURCQ9) |
 | 22 Dec 2026 | [Fine-Tune Your Own LLM: LoRA, QLoRA & PEFT](https://www.coursera.org/learn/fine-tune-your-own-llm-lora-qlora--peft) | Optional | 88% | [10-FineTune LoRA, QLoRA & PEFT](10-FineTune%20LoRA%2C%20QLoRA%20%26%20PEFT) | [verify](https://www.coursera.org/account/accomplishments/verify/YNZJHL2Y0CRJ) |
-| 25 Dec 2026 | [Probability and Statistics: To p or not to p?](https://www.coursera.org/learn/probability-statistics) | Optional | 89% | [11-Probability and Statistic](11-Probability%20and%20Statistic) | [verify](https://www.coursera.org/account/accomplishments/verify/2NLTUPNVE1PQ) |
 
 ### Not started yet (optional)
 
