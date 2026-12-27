@@ -5,26 +5,6 @@ Completed courses are backed by Coursera certificates; the dates below come from
 
 **Progress:** 12 of 14 roadmap courses completed (5/5 core courses + research support + 6 optional) · last updated 27 December 2026
 
-## Study guides
-
-One illustrated PDF per folder that explains the material in simple English, with worked examples and a short self-test.
-
-| Folder | Study guide (PDF) | Topics | Pages |
-| --- | --- | --- | --- |
-| [00-python](00-python) | [Python for Sensor Data](00-python/00%20-%20Study%20Guide%20-%20Python%20for%20Sensor%20Data.pdf) | Python basics, NumPy, pandas, files, APIs | 12 |
-| [01-introduction to ML](01-introduction%20to%20ML) | [Machine Learning Basics, Step by Step](01-introduction%20to%20ML/00%20-%20Study%20Guide%20-%20Machine%20Learning%20Basics%2C%20Step%20by%20Step.pdf) | Regression, classification, tree ensembles, clustering, PCA, cross-validation, leakage | 25 |
-| [01-introduction to ML practice](01-introduction%20to%20ML%20practice) | [A Guide to the Practice Labs](01-introduction%20to%20ML%20practice/00%20-%20Study%20Guide%20-%20A%20Guide%20to%20the%20Practice%20Labs.pdf) | Walkthrough of the practice labs: regression, classification, clustering, tuning, Titanic and rain projects | 15 |
-| [02-introduction to DeepLearning](02-introduction%20to%20DeepLearning) | [How a Model Learns](02-introduction%20to%20DeepLearning/00%20-%20Study%20Guide%20-%20How%20a%20Model%20Learns.pdf) | Training loop, loss functions, gradient descent, batches, softmax, regularization | 17 |
-| [02-introduction to DeepLearning Test](02-introduction%20to%20DeepLearning%20Test) | [Can Statistics Predict a Win?](02-introduction%20to%20DeepLearning%20Test/00%20-%20Study%20Guide%20-%20Can%20Statistics%20Predict%20a%20Win%3F.pdf) | League of Legends win prediction with logistic regression, weight decay, feature importance | 10 |
-| [03-Deep Learning w Pytorch](03-Deep%20Learning%20w%20Pytorch) | [Deep Learning with PyTorch](03-Deep%20Learning%20w%20Pytorch/00%20-%20Study%20Guide%20-%20Deep%20Learning%20with%20PyTorch.pdf) | Tensors, autograd, CNN, transfer learning, RNN/LSTM/GRU, Transformers, optimizers | 14 |
-| [04-NLP and Language Understanding](04-NLP%20and%20Language%20Understanding) | [From Words to Translation](04-NLP%20and%20Language%20Understanding/00%20-%20Study%20Guide%20-%20From%20Words%20to%20Translation.pdf) | Embeddings, n-grams, word2vec, GloVe, RNN, encoder–decoder, BLEU | 14 |
-| [05-Reproduce and Evaluate AI Research Workflows](05-Reproduce%20and%20Evaluate%20AI%20Research%20Workflows) | [Experiments You Can Repeat and Trust](05-Reproduce%20and%20Evaluate%20AI%20Research%20Workflows/00%20-%20Study%20Guide%20-%20Experiments%20You%20Can%20Repeat%20and%20Trust.pdf) | Random seeds, ablation, mean and spread, significance, reproducible setup | 11 |
-| [06-Deep Learning: Advanced Backbones and Efficient GPU](./06-Deep%20Learning%3A%20Advanced%20Backbones%20and%20Efficient%20GPU) | [Modern Backbones and Faster Training](./06-Deep%20Learning%3A%20Advanced%20Backbones%20and%20Efficient%20GPU/00%20-%20Study%20Guide%20-%20Modern%20Backbones%20and%20Faster%20Training.pdf) | ConvNeXt, ViT, normalization, RoPE, mixed precision, DDP/FSDP, fair comparisons | 14 |
-| [07-Graph NN](07-Graph%20NN) | [Graph Neural Networks](07-Graph%20NN/00%20-%20Study%20Guide%20-%20Graph%20Neural%20Networks.pdf) | Random walks, GCN, GAT, GraphSAGE, GIN, link prediction, explaining GNNs | 14 |
-| [08-GEN AI Image and Language](08-GEN%20AI%20Image%20and%20Language) | [Generating Images and Text](08-GEN%20AI%20Image%20and%20Language/00%20-%20Study%20Guide%20-%20Generating%20Images%20and%20Text.pdf) | CNN, autoencoder, VAE, diffusion, language models, seq2seq, RAG | 16 |
-| [09-Intro Deep Learning wClip](09-Intro%20Deep%20Learning%20wClip) | [From a Straight Line to CLIP](09-Intro%20Deep%20Learning%20wClip/00%20-%20Study%20Guide%20-%20From%20a%20Straight%20Line%20to%20CLIP.pdf) | SVM, neural networks, backpropagation, CNN, LSTM, attention, BERT/GPT, ViT, CLIP | 17 |
-| [10-FineTune LoRA, QLoRA & PEFT](10-FineTune%20LoRA%2C%20QLoRA%20%26%20PEFT) | [Fine-Tuning with LoRA and QLoRA](10-FineTune%20LoRA%2C%20QLoRA%20%26%20PEFT/00%20-%20Study%20Guide%20-%20Fine-Tuning%20with%20LoRA%20and%20QLoRA.pdf) | LoRA, QLoRA, GPU memory, quantization, data preparation, DoRA, DPO/ORPO, evaluation | 21 |
-
 ## Course mind map
 
 Arrows show the suggested learning path, not official Coursera prerequisites.
