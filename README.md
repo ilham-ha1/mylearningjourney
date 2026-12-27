@@ -41,8 +41,10 @@ flowchart TD
 
     VIS["<b>OPTIONAL</b><br/>Introduction to Deep Learning<br/><i>Transformer/ViT · CLIP · contrastive learning · coding lab</i><br/>✅ 21 Dec 2026"]:::done
     LORA["<b>OPTIONAL</b><br/>Fine-Tune Your Own LLM:<br/>LoRA, QLoRA & PEFT<br/><i>Adapting pretrained models</i><br/>✅ 22 Dec 2026"]:::done
+    MFOUND["<b>OPTIONAL</b><br/>Multimodal AI Foundations,<br/>Embeddings and Retrieval<br/><i>Architecture · CLIP · semantic search</i><br/>⬜ not started"]:::optional
 
     NLP --> VIS --> LORA
+    VIS -->|Multimodal concepts| MFOUND
 
     REP["<b>SUPPORTS ALL RESEARCH PATHS</b><br/>Reproduce and Evaluate AI Research Workflows<br/><i>Ablation · controlled experiments · reproducibility</i><br/>✅ 13 Dec 2026"]:::research
     F -.-> REP
@@ -67,3 +69,7 @@ flowchart TD
 | 21 Dec 2026 | [Introduction to Deep Learning](https://www.coursera.org/learn/introduction-to-deep-learning-boulder) | Optional | 90.95% | [09-Intro Deep Learning wClip](09-Intro%20Deep%20Learning%20wClip) | [verify](https://www.coursera.org/account/accomplishments/verify/YVERAZUURCQ9) |
 | 22 Dec 2026 | [Fine-Tune Your Own LLM: LoRA, QLoRA & PEFT](https://www.coursera.org/learn/fine-tune-your-own-llm-lora-qlora--peft) | Optional | 88% | [10-FineTune LoRA, QLoRA & PEFT](10-FineTune%20LoRA%2C%20QLoRA%20%26%20PEFT) | [verify](https://www.coursera.org/account/accomplishments/verify/YNZJHL2Y0CRJ) |
 | 27 Dec 2026 | [Data Prep for Machine Learning in Python](https://www.coursera.org/learn/data-prep-for-machine-learning-python) | Optional | 85% | [12-Data Preparation ML](12-Data%20Preparation%20ML) | [verify](https://www.coursera.org/account/accomplishments/verify/ONVP8THDV70K) |
+
+### Not started yet (optional)
+
+- [Multimodal AI Foundations, Embeddings and Retrieval](https://www.coursera.org/learn/multimodal-ai-foundations-embeddings-retrieval) — multimodal architectures, shared embeddings, CLIP, cross-modal similarity, and semantic search.
