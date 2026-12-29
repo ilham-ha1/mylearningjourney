@@ -3,7 +3,7 @@
 My study notes and practice notebooks, from Python basics to deep learning, as preparation for research.
 Completed courses are backed by Coursera certificates; the dates below come from each certificate's verification page.
 
-**Progress:** 13 of 16 roadmap courses completed (5/5 core courses + research support + 7 optional) · last updated 29 December 2026
+**Progress:** 13 of 14 roadmap courses completed (5/5 core courses + research support + 7 optional) · last updated 29 December 2026
 
 ## Course mind map
 
@@ -32,15 +32,12 @@ flowchart TD
     GPU["<b>OPTIONAL</b><br/>Deep Learning: Advanced Backbones<br/>and Efficient GPU Training<br/><i>ViT · AMP · DDP/FSDP · tracking</i><br/>✅ 16 Dec 2026"]:::done
     NLP["<b>CORE</b><br/>Gen AI Foundational Models for<br/>NLP & Language Understanding<br/><i>Embeddings · encoder–decoder · Seq2Seq</i><br/>✅ 12 Dec 2026"]:::main
     DATA["<b>OPTIONAL</b><br/>Data Prep for Machine Learning<br/>in Python<br/><i>Pandas · EDA · encoding · scaling</i><br/>✅ 27 Dec 2026"]:::done
-    SL1["<b>OPTIONAL</b><br/>Statistical Learning for<br/>Engineering Part 1<br/><i>MLE · regression · SVM</i><br/>⬜ not started"]:::optional
-    SL2["<b>OPTIONAL</b><br/>Statistical Learning for<br/>Engineering Part 2<br/><i>GDA · Naive Bayes · GMM/EM</i><br/>⬜ not started"]:::optional
 
     F -->|Graph data| GNN
     F -->|Generative models| GEN
     F -->|Vision & GPU| GPU
     F -->|Sequence data| NLP
     F -->|Data preparation| DATA
-    F -->|Statistical learning| SL1 --> SL2
 
     VIS["<b>OPTIONAL</b><br/>Introduction to Deep Learning<br/><i>Transformer/ViT · CLIP · contrastive learning · coding lab</i><br/>✅ 21 Dec 2026"]:::done
     LORA["<b>OPTIONAL</b><br/>Fine-Tune Your Own LLM:<br/>LoRA, QLoRA & PEFT<br/><i>Adapting pretrained models</i><br/>✅ 22 Dec 2026"]:::done
@@ -77,7 +74,6 @@ flowchart TD
 **Practice** notebooks are complete PyTorch walkthroughs of each infographic with saved results, followed by a challenge that applies the same ideas to a different case.
 There is also one for Probability and Statistics, which has no certificate row yet: [02-probability-statistics](code/02-probability-statistics.ipynb) ([infographic](summary/02%20-Probability%20and%20Statistics%20Course%20Infographic.png)).
 
-### Not started yet (optional)
+## Extra learning resources
 
-- [Statistical Learning for Engineering Part 1](https://www.coursera.org/learn/statistical-learning-for-engineering-part-1) — Northeastern University; maximum likelihood estimation, gradient descent, bias-variance, linear and logistic regression, Ridge/Lasso, and SVM with kernels, using Python and PyTorch (about 36 hours).
-- [Statistical Learning for Engineering Part 2](https://www.coursera.org/learn/statistical-learning-for-engineering-part-2) — Northeastern University; Gaussian Discriminant Analysis, Naive Bayes, decision trees, neural networks, Gaussian Mixture Models with EM, and dimensionality reduction, using Python and PyTorch (about 25 hours).
+- [ML Engineering](https://ml-course.github.io/master/) — open machine learning course by Joaquin Vanschoren with notebooks, slides, videos, and labs, from linear models to Transformers and LLM fine-tuning. The extra lectures include [Bayesian Learning](https://github.com/ML-course/master/blob/master/xtra/Bayesian%20Learning.ipynb): Bayes' rule, Naive Bayes, Gaussian processes, and Bayesian optimization ([source](https://github.com/ML-course/master), CC0).
