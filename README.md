@@ -3,8 +3,6 @@
 My study notes and practice notebooks, from Python basics to deep learning, as preparation for research.
 Completed courses are backed by Coursera certificates; the dates below come from each certificate's verification page.
 
-**Progress:** 13 of 14 roadmap courses completed (5/5 core courses + research support + 7 optional) · last updated 29 December 2026
-
 ## Course mind map
 
 Arrows show the suggested learning path, not official Coursera prerequisites.
@@ -70,9 +68,6 @@ flowchart TD
 | 22&nbsp;Dec 2026 | [Fine-Tune Your Own LLM: LoRA, QLoRA & PEFT](https://www.coursera.org/learn/fine-tune-your-own-llm-lora-qlora--peft) | SFT, LoRA/QLoRA, instruction and preference data, DPO/ORPO, adapter evaluation and serving ([infographic](summary/11%20-%20Fine-Tune%20Your%20Own%20LLM%20Infographic.png)) | 88% | [10](10-FineTune%20LoRA%2C%20QLoRA%20%26%20PEFT) | [notebook 11](code/11-finetune-llm-lora.ipynb) | [verify](https://www.coursera.org/account/accomplishments/verify/YNZJHL2Y0CRJ) |
 | 27&nbsp;Dec 2026 | [Data Prep for Machine Learning in Python](https://www.coursera.org/learn/data-prep-for-machine-learning-python) | Data validation and cleaning, EDA, imputation, train-test split, feature engineering, encoding/scaling, feature selection, leakage prevention ([infographic](summary/01%20-%20Data%20Prep%20for%20Machine%20Learning%20in%20Python.png)) | 85% | [12](12-Data%20Preparation%20ML) | [notebook 01](code/01-data-prep.ipynb) | [verify](https://www.coursera.org/account/accomplishments/verify/ONVP8THDV70K) |
 | 28&nbsp;Dec 2026 | [Multimodal AI Foundations, Embeddings and Retrieval](https://www.coursera.org/learn/multimodal-ai-foundations-embeddings-retrieval) | Multimodal architectures, preprocessing, CLIP, embeddings, and semantic retrieval ([infographic](summary/13%20-%20Multimodal%20AI%20Embeddings%20%26%20Retrieval%20Infographic.png)) | 85% | [13](13-Multimodal%20AI%20Foundations,%20Embeddings%20and%20Retrieval) | [notebook 13](code/13-multimodal-embeddings-retrieval.ipynb) | [verify](https://www.coursera.org/account/accomplishments/verify/1FW2DHG72AFH) |
-
-**Practice** notebooks are complete PyTorch walkthroughs of each infographic with saved results, followed by a challenge that applies the same ideas to a different case.
-There is also one for Probability and Statistics, which has no certificate row yet: [02-probability-statistics](code/02-probability-statistics.ipynb) ([infographic](summary/02%20-Probability%20and%20Statistics%20Course%20Infographic.png)).
 
 ## Extra learning resources
 
